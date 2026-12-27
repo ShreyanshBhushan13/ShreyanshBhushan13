@@ -23,8 +23,14 @@ I'm currently exploring **High-Level Design (HLD)**, **Low-Level Design (LLD)**,
 - **[ResolveAI](https://github.com/ShreyanshBhushan13/ResolveAI)** — AI-powered enterprise support & incident triage platform with ML routing, RAG knowledge base, and AI draft replies · **[Live Demo](https://resolveai-frontend-mu.vercel.app)**
   `Java 21` `Spring Boot 3` `React` `PostgreSQL 16` `ChromaDB` `Smile ML` `Groq & Gemini`
 
-- **[HisabKitab](https://github.com/ShreyanshBhushan13/Retail-billingSystem)** — Multi-tenant retail billing & SaaS inventory management system
+- **[HisabKitab](https://github.com/ShreyanshBhushan13/Retail-billingSystem)** — Multi-tenant retail billing & SaaS inventory management system · **[Live Demo](https://hisabkitab-ashen.vercel.app)**
   `Java` `Spring Boot` `React` `MySQL` `Docker`
+
+- **[MagicRocks](https://github.com/ShreyanshBhushan13/magic-rock)** — MERN Stack Real Estate Marketplace with property listings, search, and authentication
+  `MongoDB` `Express` `React` `Node.js` `Tailwind CSS`
+
+- **[Shopify Storefront & Backend](https://github.com/ShreyanshBhushan13/shopify-assignment)** — Custom Shopify theme and Node.js backend integration with automated tests and Postman collection
+  `JavaScript` `Node.js` `Shopify Theme` `REST API`
 
 
 ---
