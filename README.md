@@ -18,10 +18,10 @@ I'm currently exploring **High-Level Design (HLD)**, **Low-Level Design (LLD)**,
 `Java` `C++` `C` `JavaScript` `SQL` `HTML5` `CSS3`
 
 ### Frameworks, Libraries & Tools
-`Spring Boot` `Spring Security` `Spring Data JPA` `Hibernate` `React.js` `Node.js` `Express.js` `MongoDB` `Tailwind CSS` `Bootstrap` `Vite` `PostgreSQL` `MySQL` `H2` `Flyway` `ChromaDB` `IndexedDB` `Docker` `Docker Compose` `Maven` `Git` `GitHub` `Postman` `VS Code`
+`Spring Boot` `Spring Security` `Spring Data JPA` `Hibernate` `React.js` `Node.js` `Express.js` `MongoDB` `Tailwind CSS` `Bootstrap` `Vite` `PostgreSQL` `MySQL` `TiDB Cloud` `Redis` `H2` `Flyway` `ChromaDB` `IndexedDB` `Docker` `Docker Compose` `GitHub Actions` `Maven` `Vercel` `Render` `Git` `GitHub` `Postman` `VS Code`
 
 ### AI & GenAI
-`RAG (ChromaDB)` `Java Smile ML` `Google Gemini API` `Groq LLM` `LLM Integration` `Codex`
+`RAG (ChromaDB)` `Java Smile ML` `Naive Bayes` `Google Gemini API` `Groq LLM` `LLM Integration` `Prompt Engineering` `Codex`
 
 ### Core CS & Concepts
 `Data Structures & Algorithms` `Object-Oriented Programming` `DBMS` `Operating Systems` `Computer Networks` `HLD & LLD` `System Design` `RESTful APIs` `JWT Authentication` `Multi-Tenant SaaS`
@@ -39,9 +39,9 @@ I'm currently exploring **High-Level Design (HLD)**, **Low-Level Design (LLD)**,
 ## 🚀 Featured Projects
 
 ### 1. [ResolveAI — AI Support & Incident Triage Platform](https://github.com/ShreyanshBhushan13/ResolveAI) · [Live Demo](https://resolveai-frontend-mu.vercel.app)
-- Full-stack B2B support & incident triage platform built in **Java 21 (Spring Boot 3)** and **React 18**, with **PostgreSQL 16** (**Flyway** migrations), **JWT**, **Google OAuth**, and **3-role RBAC**.
+- Full-stack B2B support & incident triage platform built in **Java 21 (Spring Boot 3)** and **React 18**, with **MySQL 8** (**TiDB**, **Flyway** migrations), **JWT**, **Google OAuth**, and **3-role RBAC**.
 - Pure-Java **Smile Multinomial Naive Bayes** auto-triage (**980** tickets, **stratified 80/20 split**, **< 5 ms** inference) with macro/per-class precision-recall and top-3 keyword explainability.
-- **RAG** knowledge base using **Apache PDFBox** (**600-char** chunks / **100-char** overlap), **Gemini Embeddings**, **ChromaDB**, and **Groq LLM** with a **58%** similarity guardrail and dual-store retry tracking.
+- **RAG** knowledge base using **Apache PDFBox** (**600-char** chunks / **100-char** overlap), **Gemini Embeddings**, **ChromaDB**, and **Groq LLM** with a **58%** similarity guardrail, dual-store retry tracking, automated **14** JUnit 5 + **3** Vitest tests in **GitHub Actions CI**, and deployment on **Vercel**, **Render**, and **TiDB**.
 
 ### 2. [HisabKitab — Multi-Tenant Retail POS & GST Billing](https://github.com/ShreyanshBhushan13/Retail-billingSystem) · [Live Demo](https://hisabkitab-ashen.vercel.app)
 - Isolated multi-store workspaces with Admin/Cashier RBAC, store recovery codes, and configurable loyalty rules.
